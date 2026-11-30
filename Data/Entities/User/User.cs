@@ -38,7 +38,7 @@ public class User
     public bool IsActive { get; set; } = true;
     
     [Column("additional_fields")]
-    public JsonContent? AdditionalFields { get; set; }
+    public JsonDocument? AdditionalFields { get; set; }
     
     [ForeignKey(nameof(Role))]
     public virtual UserRole UserRole { get; set; } = null!;

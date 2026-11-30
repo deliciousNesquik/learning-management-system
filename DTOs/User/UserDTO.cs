@@ -1,5 +1,7 @@
 ﻿namespace LMS.DTOs.User;
 
+using System.Text.Json;
+
 public class UserDto
 {
     public Guid Uuid { get; init; }
@@ -27,5 +29,5 @@ public class UserDto
     ///     insurance : "5346573252",
     /// }
     /// </summary>
-    public JsonContent? AdditionalFields { get; set; }
+    public JsonDocument? AdditionalFields { get; set; }
 }
